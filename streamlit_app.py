@@ -1024,4 +1024,4 @@ if not st.session_state.logged_in:
 else:
     main_app()
 
-st.markdown('<div class="footer">DEPLOYED BY SYCO AHSAN🇮🇳 WP+xxxxxxxxxxx</div>', unsafe_allow_html=True)
+st.markdown('<div class="footer">DEPLOYED BY SYCO AHSAN WP+xxxxxxxxxxx</div>', unsafe_allow_html=True)
